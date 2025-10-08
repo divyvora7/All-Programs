@@ -1,0 +1,16 @@
+//  Q-8 :  Print the first N natural numbers.
+
+
+
+
+    #include <stdio.h>
+    int main()
+  {
+    int n;
+    printf("Enter N: ");
+    scanf("%d", &n);
+    for(int i=1;i<=n;i++) printf("%d ", i);
+    printf("\n");
+    return 0;
+  }
+
